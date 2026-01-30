@@ -1,0 +1,22 @@
+{
+    "name": "com.emiraksoy.procedural-furniture",
+    "version": "1.0.0",
+    "displayName": "Procedural Furniture Placement",
+    "description": "Grid-based procedural furniture placement system for Unity with smart wall alignment and path blocking.",
+    "unity": "2021.3",
+    "documentationUrl": "https://github.com/emirakssoy/unity-procedural-furniture",
+    "changelogUrl": "https://github.com/emirakssoy/unity-procedural-furniture/blob/main/CHANGELOG.md",
+    "licensesUrl": "https://github.com/emirakssoy/unity-procedural-furniture/blob/main/LICENSE",
+    "keywords": [
+        "procedural",
+        "furniture",
+        "generation",
+        "room",
+        "placement",
+        "grid"
+    ],
+    "author": {
+        "name": "Emir Aksoy",
+        "url": "https://github.com/emirakssoy"
+    }
+}
